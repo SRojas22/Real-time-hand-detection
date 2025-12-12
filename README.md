@@ -29,7 +29,7 @@ This repository documents a completed computer vision demo that detects and visu
 - MediaPipe (hand landmark detection)
 
 ## Demo
-![Demo](assets/demo.gif)
+![Demo](assets/demo.png)
 
 
 ## How to run locally
