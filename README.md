@@ -1,7 +1,10 @@
 # Real-Time Hand Detection
 
+how it looks video: https://youtu.be/BV21eySf3e4
+
 **Originally developed:** Feb 2025  
 This repository documents a completed computer vision demo that detects and visualizes hand landmarks in real time using a webcam.
+
 
 ## What it does
 - Captures live webcam video
